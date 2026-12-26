@@ -1,6 +1,6 @@
 # 555 timer blinker
 
-A 40 x 30 mm two-layer KiCad board where an NE555 timer flashes a 5 mm LED about 1.5 times a second, with no microcontroller or code. It is the second project in a series of practice boards that lead up to the [machine health node](https://github.com/rome9080/machine-health-node). This one covers passive footprints, power flags, a ground pour, silkscreen, and exporting Gerber and drill files.
+A 40 x 30 mm two-layer KiCad board where an NE555 timer flashes a 5 mm LED about 1.5 times a second, with no microcontroller or code. It is the second project in a series of practice boards that lead up to the [machine health node](https://github.com/RomanWasil/machine-health-node). This one covers passive footprints, power flags, a ground pour, silkscreen, and exporting Gerber and drill files.
 
 ![3D view of the 555 blinker](3d-view.png)
 

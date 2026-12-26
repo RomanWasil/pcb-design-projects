@@ -1,6 +1,6 @@
 # PCB Design Projects
 
-Small KiCad boards built as practice for my [machine health node](https://github.com/rome9080/machine-health-node), a 4-layer FPGA board for monitoring machine vibration. Each folder covers one skill I needed for the main board and has its own README with the design decisions.
+Small KiCad boards built as practice for my [machine health node](https://github.com/RomanWasil/machine-health-node), a 4-layer FPGA board for monitoring machine vibration. Each folder covers one skill I needed for the main board and has its own README with the design decisions.
 
 | # | Project | What I practiced | Status |
 |---|---------|------------------|--------|

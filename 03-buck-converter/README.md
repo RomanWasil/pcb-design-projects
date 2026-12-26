@@ -1,6 +1,6 @@
 # 5 V buck converter board
 
-A 30 x 25 mm two-layer KiCad board that turns a 7 V to 24 V input (a 12 V adapter is the typical case) into a fixed 5 V output, rated up to 2 A, using a Diodes Inc. AP63205 switching regulator. It is the third project in a series of practice boards that lead up to the [machine health node](https://github.com/rome9080/machine-health-node). This one covers reading a datasheet to pick parts, power-trace widths with net classes, a ground plane with stitching vias, and exporting Gerber and drill files for a board I plan to build.
+A 30 x 25 mm two-layer KiCad board that turns a 7 V to 24 V input (a 12 V adapter is the typical case) into a fixed 5 V output, rated up to 2 A, using a Diodes Inc. AP63205 switching regulator. It is the third project in a series of practice boards that lead up to the [machine health node](https://github.com/RomanWasil/machine-health-node). This one covers reading a datasheet to pick parts, power-trace widths with net classes, a ground plane with stitching vias, and exporting Gerber and drill files for a board I plan to build.
 
 ![3D view of the buck converter board](3d-view.png)
 

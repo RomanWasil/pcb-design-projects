@@ -1,6 +1,6 @@
 # USB-C power breakout board
 
-A 30 x 20 mm two-layer KiCad board that takes 5 V from a USB-C charger or port and brings it out on a 2-pin header, with a resettable fuse and a TVS diode for protection. Project 4 in a series of practice boards leading up to the [machine health node](https://github.com/rome9080/machine-health-node).
+A 30 x 20 mm two-layer KiCad board that takes 5 V from a USB-C charger or port and brings it out on a 2-pin header, with a resettable fuse and a TVS diode for protection. Project 4 in a series of practice boards leading up to the [machine health node](https://github.com/RomanWasil/machine-health-node).
 
 ![3D view](3d-view.png)
 
