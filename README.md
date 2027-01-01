@@ -10,4 +10,9 @@ Small KiCad boards built as practice for my [machine health node](https://github
 | 4 | [USB-C power breakout](04-usb-c-breakout/) | USB-C CC resistors, fuse and TVS protection, power net class, a via bridge, ground pour | Done, ERC and DRC clean, not built yet |
 | 5 | [IMU breakout](05-imu-breakout/) | I2C pull-ups, decoupling placement, LGA footprint, design rules | Done, ERC and DRC clean, not built yet |
 
-More projects will be added to this table as they are finished.
+## Larger projects
+
+| Project | What it is | Status |
+|---------|------------|--------|
+| [ESP32-C3 USB-C dev board](https://github.com/RomanWasil/esp32-c3-dev-board) | 2-layer dev board with USB-C, regulator, buttons and headers | Planned |
+| [Machine health node](https://github.com/RomanWasil/machine-health-node) | 4-layer FPGA board for machine vibration monitoring | In progress: parts placed, routing not done |
