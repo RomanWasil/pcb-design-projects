@@ -16,3 +16,5 @@ Small KiCad boards built as practice for my [machine health node](https://github
 |---------|------------|--------|
 | [ESP32-C3 USB-C dev board](https://github.com/RomanWasil/esp32-c3-dev-board) | 2-layer dev board with USB-C, regulator, buttons and headers | Schematic done, ERC clean, layout next |
 | [Machine health node](https://github.com/RomanWasil/machine-health-node) | 4-layer FPGA board for machine vibration monitoring | In progress: parts placed, routing not done |
+
+Videos from the 25-day challenge are in [videos](videos/).
